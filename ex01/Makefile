@@ -6,7 +6,7 @@
 #    By: ttokuda <ttokuda@student.42tokyo.jp>       +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/05/24 02:46:37 by ttokuda           #+#    #+#              #
-#    Updated: 2026/05/25 03:16:43 by ttokuda          ###   ########.fr        #
+#    Updated: 2026/12/26 19:59:00 by ttokuda          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -29,4 +29,4 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: all clean fclean
+.PHONY: all clean fclean re
